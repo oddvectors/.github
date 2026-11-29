@@ -1,12 +1,15 @@
-# OddVectors
+<p align="center"><img src="logo.png" width="96" alt="OddVectors logo"></p>
 
-Small open-source tools, built after hours. Each project solves one real problem, ships with its source, and stays free.
+<h1 align="center">OddVectors</h1>
+
+
+<p align="center">Small open-source tools, built after hours.<br>Each project solves one real problem, ships with its source, and stays free.</p>
 
 ## Projects
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| [OpenMic](https://github.com/oddvectors/openmic) | Free push-to-talk dictation for macOS. Press a key in any app, speak, and the text is typed where your cursor is. A free alternative to Wispr Flow and Superwhisper. | Swift, SwiftUI, Chrome extension |
+| <img src="https://raw.githubusercontent.com/oddvectors/openmic/main/docs/icon.png" width="20" alt=""> [OpenMic](https://github.com/oddvectors/openmic) | Free push-to-talk dictation for macOS. Press a key in any app, speak, and the text is typed where your cursor is. A free alternative to Wispr Flow and Superwhisper. | Swift, SwiftUI, Chrome extension |
 
 ## Principles
 
